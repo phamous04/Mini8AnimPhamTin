@@ -16,6 +16,7 @@ import javax.swing.border.EmptyBorder;
 import composants.Horloge;
 import composants.Mascotte;
 import composants.Pastilles;
+import composants.ZoneAnimation;
 
 /**
  * Application pour tester divers composants anim�s non reli�s entre eux
@@ -52,8 +53,9 @@ public class ApplicationAnimations extends JFrame {
 	 * Creer l'interface et mettre en place les ecouteurs
 	 */
 	public ApplicationAnimations() {
+		setTitle("Tin Pham");
 		setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
-		setBounds(100, 100, 608, 347);
+		setBounds(100, 100, 893, 350);
 		contentPane = new JPanel();
 		contentPane.setBorder(new EmptyBorder(5, 5, 5, 5));
 		setContentPane(contentPane);
@@ -84,7 +86,6 @@ public class ApplicationAnimations extends JFrame {
 		mascotteGauche.setBounds(325, 213, 69, 71);
 		contentPane.add(mascotteGauche);
 		
-		mascotteGauche.demarrer();
 		System.out.println("Les mascottes sont d�marr�es");
 		
 		JLabel lblTitre3 = new JLabel("Animation cyclique");
@@ -112,5 +113,9 @@ public class ApplicationAnimations extends JFrame {
 		mascotteCentre = new Mascotte();
 		mascotteCentre.setBounds(404, 213, 69, 71);
 		contentPane.add(mascotteCentre);
+		
+		ZoneAnimation zoneAnimation = new ZoneAnimation();
+		zoneAnimation.setBounds(601, 44, 268, 258);
+		contentPane.add(zoneAnimation);
 	}
 }

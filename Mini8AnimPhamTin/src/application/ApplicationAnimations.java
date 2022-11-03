@@ -75,10 +75,6 @@ public class ApplicationAnimations extends JFrame {
 		btnDemarrerHorloge.addActionListener(new ActionListener() {
 			public void actionPerformed(ActionEvent e) {
 				horloge.demarrer();
-				cercleDePast.demarrer();
-				mascotteGauche.demarrer();
-				mascotteCentre.demarrer();
-				mascotteDroite.demarrer();
 			}
 		});
 		btnDemarrerHorloge.setBounds(316, 81, 144, 30);
@@ -116,6 +112,5 @@ public class ApplicationAnimations extends JFrame {
 		mascotteCentre = new Mascotte();
 		mascotteCentre.setBounds(404, 213, 69, 71);
 		contentPane.add(mascotteCentre);
-
 	}
 }

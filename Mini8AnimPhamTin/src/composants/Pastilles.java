@@ -21,6 +21,7 @@ public class Pastilles extends JPanel implements Runnable{
 	
 	public Pastilles() {
 		setBackground(Color.cyan);
+		demarrer();
 	}
 
 	@Override
